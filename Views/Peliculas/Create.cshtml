@@ -1,0 +1,26 @@
+@model ProjecteMP09.Models.Pelicula
+
+@{
+    ViewData["Title"] = "Nueva Película";
+}
+
+<h1>Añadir Película</h1>
+
+<div style="max-width: 500px;">
+    <form asp-action="Create" method="post" novalidate>
+        <div class="mb-3">
+            <label asp-for="Titulo" class="form-label">Título</label>
+            <input asp-for="Titulo" class="form-control" aria-required="true" />
+        </div>
+        <div class="mb-3">
+            <label asp-for="Director" class="form-label">Director</label>
+            <input asp-for="Director" class="form-control" aria-required="true" />
+        </div>
+        <div class="mb-3">
+            <label asp-for="Anyo" class="form-label">Año</label>
+            <input asp-for="Anyo" class="form-control" type="number" aria-required="true" />
+        </div>
+        <button type="submit" class="btn btn-primary">Guardar</button>
+        <a href="/Peliculas" class="btn btn-secondary">Cancelar</a>
+    </form>
+</div>

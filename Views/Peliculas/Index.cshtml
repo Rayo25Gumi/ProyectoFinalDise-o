@@ -1,0 +1,34 @@
+@model IEnumerable<ProjecteMP09.Models.Pelicula>
+
+@{
+    ViewData["Title"] = "Películas";
+}
+
+<h1>Lista de Películas</h1>
+
+<a href="/Peliculas/Create" class="btn btn-success mb-3" role="button">Añadir nueva película</a>
+
+<table class="table table-striped" role="table" aria-label="Lista de películas">
+    <thead>
+        <tr>
+            <th scope="col">Título</th>
+            <th scope="col">Director</th>
+            <th scope="col">Año</th>
+            <th scope="col">Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var p in Model)
+        {
+            <tr>
+                <td>@p.Titulo</td>
+                <td>@p.Director</td>
+                <td>@p.Anyo</td>
+                <td>
+                    <a href="/Peliculas/Edit/@p.Id" class="btn btn-sm btn-warning" aria-label="Editar @p.Titulo">Editar</a>
+                    <a href="/Peliculas/Delete/@p.Id" class="btn btn-sm btn-danger" aria-label="Eliminar @p.Titulo" onclick="return confirm('¿Seguro que quieres eliminar esta película?')">Eliminar</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

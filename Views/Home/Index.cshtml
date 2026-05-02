@@ -1,0 +1,22 @@
+﻿@model ProjecteMP09.Models.JokeModel
+
+@{
+    ViewData["Title"] = "Inicio";
+}
+
+<h1>Bienvenido al Proyecto MP09</h1>
+<p class="lead">Aplicación de gestión de películas con consumo de API externa.</p>
+
+<div class="card mt-4" style="max-width: 600px;">
+    <div class="card-header bg-primary text-white">
+        <h2 class="h5 mb-0">Chiste del día (API externa)</h2>
+    </div>
+    <div class="card-body">
+        <p><strong>@Model?.Setup</strong></p>
+        <p>@Model?.Punchline</p>
+    </div>
+</div>
+
+<div class="mt-4">
+    <a href="/Peliculas" class="btn btn-dark" role="button">Ver las películas</a>
+</div>
