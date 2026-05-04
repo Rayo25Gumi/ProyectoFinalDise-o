@@ -1,6 +1,7 @@
 # Proyecto MP09 - Gestión de Películas
 
 ## Justificación y motivación
+
 Aplicación web para gestionar una lista de películas, consumiendo una API externa
 de chistes como demostración de integración de servicios web. El objetivo es
 practicar la arquitectura MVC con .NET Core y el acceso a base de datos MySQL.
@@ -8,7 +9,7 @@ practicar la arquitectura MVC con .NET Core y el acceso a base de datos MySQL.
 ## Esquema de arquitectura
 
 [Usuario] → [Vista Razor] → [Controlador] → [Modelo] → [Base de datos MySQL]
-                                          ↘ [API externa (Jokes API)]
+↘ [API externa (Jokes API)]
 
 ## Explicación del código MVC
 
@@ -26,7 +27,7 @@ practicar la arquitectura MVC con .NET Core y el acceso a base de datos MySQL.
 ## Rutas implementadas
 
 | Ruta                | Método | Descripción                           |
-|---------------------|--------|---------------------------------------|
+| ------------------- | ------ | ------------------------------------- |
 | `/`                 | GET    | Página principal con chiste de la API |
 | `/Peliculas`        | GET    | Lista todas las películas de la BD    |
 | `/Peliculas/Create` | GET    | Formulario para crear película        |
@@ -42,3 +43,7 @@ practicar la arquitectura MVC con .NET Core y el acceso a base de datos MySQL.
 - Consumir una API de películas real como TMDB
 - Añadir búsqueda y filtrado por director o año
 - Añadir validación de formularios en el lado del cliente
+
+## Enlace a la web publica
+
+http://marcgumi-001-site1.jtempurl.com

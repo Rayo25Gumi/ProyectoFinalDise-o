@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<parameters>
+  <parameter name="IIS Web Application Name" description="" value="marcgumi-001-site1" tags="IisApp">
+    <parameterEntry kind="ProviderPath" scope="IisApp" match="^/Users/marc/Documents/Clase/Año\ 2/Diseño\ de\ interfaces/3r/Proyecto/ProjecteMP09/bin/Release/net8\.0/publish/$" />
+  </parameter>
+</parameters>
